@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CCTVSimulationMPA201", "CCTVSimulationMPA201\CCTVSimulationMPA201.csproj", "{A6A84B83-6FCF-4F09-8496-D1A86A9FFDB7}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{A6A84B83-6FCF-4F09-8496-D1A86A9FFDB7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A6A84B83-6FCF-4F09-8496-D1A86A9FFDB7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A6A84B83-6FCF-4F09-8496-D1A86A9FFDB7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A6A84B83-6FCF-4F09-8496-D1A86A9FFDB7}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {CAC65272-A7AA-465E-996B-E9FC5BA17723}
+	EndGlobalSection
+EndGlobal
